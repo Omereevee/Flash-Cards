@@ -76,8 +76,8 @@ no_img = PhotoImage(file="images/wrong.png")
 
 flash_card = Canvas(width=800, height=526, highlightthickness=0, background=BACKGROUND_COLOR)
 
-background1 = flash_card.create_image(400, 263, image=front_card_img)
-language = flash_card.create_text(400, 150, text="Malayalam", font=("Ariel", 30, "italic"), fill="black")
+background1 = flash_card.create_image(800/2, 263, image=front_card_img)
+language = flash_card.create_text(800/2, 150, text="Malayalam", font=("Ariel", 30, "italic"), fill="black")
 word = flash_card.create_text(400, 263, text=DATA[WORD_ON]["Malayalam"], font=("Ariel", 60, "bold"), fill="black")
 
 yes_button = Button(image=yes_img, highlightthickness=0, borderwidth=0, command=yes_pressed)
